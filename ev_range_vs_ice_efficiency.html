@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Bokeh Plot</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-3.10.2.min.js"></script>
+<script>
+Bokeh.set_log_level("info");
+</script>
+  </head>
+  <body>
+    <div id="fb59bfcb-d121-4705-b021-3481f6b01ca5" data-root-id="p1121" style="display: contents;"></div>
+  
+    <script type="application/json" id="c8ef27fa-56cd-429c-b36a-ce807ae5a158">
+      {"37072150-e87a-49b6-bb44-de42b273de94":{"version":"3.10.2","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"p1168","attributes":{"notifications":{"type":"object","name":"Notifications","id":"p1169"}}},"roots":[{"type":"object","name":"Figure","id":"p1121","attributes":{"width":850,"height":500,"x_range":{"type":"object","name":"DataRange1d","id":"p1122"},"y_range":{"type":"object","name":"DataRange1d","id":"p1123"},"x_scale":{"type":"object","name":"LinearScale","id":"p1131"},"y_scale":{"type":"object","name":"LinearScale","id":"p1132"},"title":{"type":"object","name":"Title","id":"p1124","attributes":{"text":"EV Range vs. ICE Efficiency"}},"renderers":[{"type":"object","name":"GlyphRenderer","id":"p1162","attributes":{"data_source":{"type":"object","name":"ColumnDataSource","id":"p1156","attributes":{"selected":{"type":"object","name":"Selection","id":"p1157","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1158"},"data":{"type":"map","entries":[["x",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/xOucndhTSl0YIACAIS/8KQQAAAA"},"shape":[2],"dtype":"float64","order":"little"}],["y",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NggAC5zTlyuoHmDgBzCQztEAAAAA=="},"shape":[2],"dtype":"float64","order":"little"}],["hatch_color",["#2a9d8f","#e63946"]],["fill_color",["#2a9d8f","#e63946"]],["line_color",["#2a9d8f","#e63946"]]]}}},"view":{"type":"object","name":"CDSView","id":"p1163","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1164"}}},"glyph":{"type":"object","name":"Scatter","id":"p1159","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"size":{"type":"value","value":15},"line_color":{"type":"field","field":"line_color"},"line_alpha":{"type":"value","value":0.8},"fill_color":{"type":"field","field":"fill_color"},"fill_alpha":{"type":"value","value":0.8},"hatch_color":{"type":"field","field":"hatch_color"},"hatch_alpha":{"type":"value","value":0.8}}},"nonselection_glyph":{"type":"object","name":"Scatter","id":"p1160","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"size":{"type":"value","value":15},"line_color":{"type":"field","field":"line_color"},"line_alpha":{"type":"value","value":0.1},"fill_color":{"type":"field","field":"fill_color"},"fill_alpha":{"type":"value","value":0.1},"hatch_color":{"type":"field","field":"hatch_color"},"hatch_alpha":{"type":"value","value":0.1}}},"muted_glyph":{"type":"object","name":"Scatter","id":"p1161","attributes":{"x":{"type":"field","field":"x"},"y":{"type":"field","field":"y"},"size":{"type":"value","value":15},"line_color":{"type":"field","field":"line_color"},"line_alpha":{"type":"value","value":0.2},"fill_color":{"type":"field","field":"fill_color"},"fill_alpha":{"type":"value","value":0.2},"hatch_color":{"type":"field","field":"hatch_color"},"hatch_alpha":{"type":"value","value":0.2}}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p1130","attributes":{"tools":[{"type":"object","name":"PanTool","id":"p1143"},{"type":"object","name":"WheelZoomTool","id":"p1144","attributes":{"renderers":"auto"}},{"type":"object","name":"BoxZoomTool","id":"p1145","attributes":{"overlay":{"type":"object","name":"BoxAnnotation","id":"p1146","attributes":{"syncable":false,"line_color":"black","line_alpha":1.0,"line_width":2,"line_dash":[4,4],"fill_color":"lightgrey","fill_alpha":0.5,"level":"overlay","visible":false,"left":{"type":"number","value":"nan"},"right":{"type":"number","value":"nan"},"top":{"type":"number","value":"nan"},"bottom":{"type":"number","value":"nan"},"left_units":"canvas","right_units":"canvas","top_units":"canvas","bottom_units":"canvas","handles":{"type":"object","name":"BoxInteractionHandles","id":"p1152","attributes":{"all":{"type":"object","name":"AreaVisuals","id":"p1151","attributes":{"fill_color":"white","hover_fill_color":"lightgray"}}}}}}}},{"type":"object","name":"SaveTool","id":"p1153"},{"type":"object","name":"ResetTool","id":"p1154"},{"type":"object","name":"HelpTool","id":"p1155"},{"type":"object","name":"HoverTool","id":"p1167","attributes":{"renderers":"auto","tooltips":[["Category","@Category"],["X Value","@X"],["Y Value","@Y"]],"sort_by":null}}]}},"left":[{"type":"object","name":"LinearAxis","id":"p1138","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1139","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p1140"},"axis_label":"ICE Combined MPG","major_label_policy":{"type":"object","name":"AllLabels","id":"p1141"}}}],"below":[{"type":"object","name":"LinearAxis","id":"p1133","attributes":{"ticker":{"type":"object","name":"BasicTicker","id":"p1134","attributes":{"mantissas":[1,2,5]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p1135"},"axis_label":"EV Range (miles)","major_label_policy":{"type":"object","name":"AllLabels","id":"p1136"}}}],"center":[{"type":"object","name":"Grid","id":"p1137","attributes":{"axis":{"id":"p1133"}}},{"type":"object","name":"Grid","id":"p1142","attributes":{"dimension":1,"axis":{"id":"p1138"}}},{"type":"object","name":"Label","id":"p1165","attributes":{"text":"EV","text_font_size":"10pt","text_align":"center","x":278.25128581925054,"y":0.0}},{"type":"object","name":"Label","id":"p1166","attributes":{"text":"ICE","text_font_size":"10pt","text_align":"center","x":0.0,"y":23.31709470895577}}]}}]}}
+    </script>
+    <script>
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('c8ef27fa-56cd-429c-b36a-ce807ae5a158').textContent;
+              const render_items = [{"docid":"37072150-e87a-49b6-bb44-de42b273de94","roots":{"p1121":"fb59bfcb-d121-4705-b021-3481f6b01ca5"},"root_ids":["p1121"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>
