@@ -1,7 +1,6 @@
 import pandas as pd
-import numpy as np
 from bokeh.plotting import figure, show, output_file
-from bokeh.models import HoverTool, Span, NumeralTickFormatter, Label
+from bokeh.models import HoverTool, Span, NumeralTickFormatter
 
 
 df = pd.read_csv('vehicles.csv')
@@ -42,10 +41,10 @@ p = figure(
 p.xaxis.formatter = NumeralTickFormatter(format="0,0")
 p.yaxis.formatter = NumeralTickFormatter(format="0,0")
 
-p.line(miles, gas_total_co2, legend_label="Gas Vehicle (ICE)", line_width=3, color="#e63946")
-p.line(miles, ev_total_co2, legend_label="Electric Vehicle (EV - Avg Grid)", line_width=3, color="#2a9d8f")
+p.line(miles, gas_total_co2, legend_label="Gas Vehicle (ICE)", line_width=3, color="red")
+p.line(miles, ev_total_co2, legend_label="Electric Vehicle (EV - Avg Grid)", line_width=3, color="seagreen")
 
-breakeven_line = Span(location=breakeven_miles, dimension='height', line_color='#264653', line_dash='dashed', line_width=2)
+breakeven_line = Span(location=breakeven_miles, dimension='height', line_color='darkgray', line_dash='dashed', line_width=2)
 p.add_layout(breakeven_line)
 
 
@@ -59,7 +58,6 @@ p.legend.location = "top_left"
 show(p)
 
 
-# Fuel Efficiency Comparison
 output_file("fuel_efficiency_comparison.html")
 
 
@@ -71,7 +69,7 @@ fuel_efficiency_data = pd.DataFrame({
     'Combined_MPG': [avg_ice_combined_mpg, avg_ev_combined_mpg]
 })
 
-p4 = figure(
+p2 = figure(
     title="Fuel Efficiency Comparison: ICE vs EV",
     x_axis_label="Vehicle Category",
     y_axis_label="Combined MPG",
@@ -80,11 +78,11 @@ p4 = figure(
     height=500
 )
 
-p4.vbar(
+p2.vbar(
     x=fuel_efficiency_data['Category'],
     top=fuel_efficiency_data['Combined_MPG'],
     width=0.5,
-    color=["#e63946", "#2a9d8f"]
+    color=["firebrick", "seagreen"]
 )
 
-show(p4)
+show(p2)
